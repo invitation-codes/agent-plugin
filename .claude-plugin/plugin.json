@@ -1,0 +1,23 @@
+{
+  "name": "invitation",
+  "displayName": "Invitation",
+  "version": "0.1.0",
+  "description": "Looks up signup deals, mostly member referral links, for apps and services by name or website.",
+  "author": {
+    "name": "Invitation",
+    "url": "https://invitation.app"
+  },
+  "homepage": "https://invitation.app/plugin",
+  "keywords": [
+    "referral",
+    "invite-codes",
+    "signup-bonus",
+    "deals",
+    "mcp"
+  ],
+  "documentationUrl": "https://invitation.app/plugin",
+  "supportUrl": "https://invitation.app/support",
+  "privacyPolicyUrl": "https://invitation.app/legal/privacy",
+  "termsOfServiceUrl": "https://invitation.app/legal/terms",
+  "icon": "./assets/logo.png"
+}

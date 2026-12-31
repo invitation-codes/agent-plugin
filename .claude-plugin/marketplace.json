@@ -1,0 +1,16 @@
+{
+  "name": "invitation",
+  "owner": {
+    "name": "Invitation",
+    "url": "https://invitation.app"
+  },
+  "description": "Looks up signup deals, mostly member referral links, for apps and services by name or website.",
+  "plugins": [
+    {
+      "name": "invitation",
+      "displayName": "Invitation",
+      "source": "./",
+      "description": "Looks up signup deals, mostly member referral links, for apps and services by name or website."
+    }
+  ]
+}

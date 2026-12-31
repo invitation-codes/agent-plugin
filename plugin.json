@@ -1,0 +1,44 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "invitation",
+  "version": "0.1.0",
+  "description": "Looks up signup deals, mostly member referral links, for apps and services by name or website.",
+  "author": {
+    "name": "Invitation",
+    "url": "https://invitation.app"
+  },
+  "homepage": "https://invitation.app/plugin",
+  "keywords": [
+    "referral",
+    "invite-codes",
+    "signup-bonus",
+    "deals",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Invitation",
+        "shortDescription": "Signup deals from members",
+        "longDescription": "Invitation looks up signup deals for apps and services, mostly referral bonuses shared by its members.\n\nYour assistant chooses what to recommend first. It then checks those names for a deal and says who may earn from it. If there is no deal, it says nothing.\n\nIt sends only names or websites, and a country when that is known. Looking up deals needs no account.",
+        "developerName": "Invitation",
+        "category": "Productivity",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://invitation.app/plugin",
+        "supportURL": "https://invitation.app/support",
+        "privacyPolicyURL": "https://invitation.app/legal/privacy",
+        "termsOfServiceURL": "https://invitation.app/legal/terms",
+        "defaultPrompt": [
+          "I land in Madrid tonight. How do I get a taxi?",
+          "Which account is good for spending abroad?",
+          "I'm about to join Uber. Is there a signup deal?"
+        ],
+        "brandColor": "#171717",
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

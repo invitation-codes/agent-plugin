@@ -1,0 +1,20 @@
+{
+  "name": "invitation",
+  "interface": {
+    "displayName": "Invitation"
+  },
+  "plugins": [
+    {
+      "name": "invitation",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

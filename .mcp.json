@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "invitation": {
+      "type": "http",
+      "url": "https://invitation.app/mcp"
+    }
+  }
+}
