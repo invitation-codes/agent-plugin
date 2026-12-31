@@ -31,7 +31,7 @@
         "privacyPolicyURL": "https://invitation.app/legal/privacy",
         "termsOfServiceURL": "https://invitation.app/legal/terms",
         "defaultPrompt": [
-          "I land in Madrid tonight. How do I get a taxi?",
+          "Find me an affordable phone plan.",
           "Which account is good for spending abroad?",
           "I'm about to join Uber. Is there a signup deal?"
         ],
